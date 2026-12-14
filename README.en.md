@@ -42,7 +42,3 @@ You can choose from two card types:
 
 - **Underlined card**: the sentence on the front with the chosen words underlined, and their meanings on the back
 - **Fill-in-the-blank card**: the sentence with the words replaced by their meanings on the front, and the original sentence on the back
-
-## Tech
-
-Next.js 13 (static export), TypeScript, Tailwind CSS, Chrome Extensions API (Manifest V3), AnkiConnect

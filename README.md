@@ -42,7 +42,3 @@
 
 - **下線カード**：表に英文（選んだ単語に下線）、裏に単語の意味
 - **穴埋めカード**：表に意味が穴になった英文、裏に元の英文
-
-## 技術
-
-Next.js 13（静的書き出し）, TypeScript, Tailwind CSS, Chrome Extensions API（Manifest V3）, AnkiConnect
